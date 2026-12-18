@@ -1,0 +1,121 @@
+fault,description,model,statistic,detection_rate,FAR_before_onset,delay_min,shutdown
+1,"A/C feed ratio, B comp. const. (step)",PCA,T2,99.25093632958801,0.0,18.0,False
+1,"A/C feed ratio, B comp. const. (step)",PCA,SPE,99.50062421972534,3.75,12.0,False
+1,"A/C feed ratio, B comp. const. (step)",PCA,Combined,99.50062421972534,3.125,12.0,False
+1,"A/C feed ratio, B comp. const. (step)",DPCA,T2,99.25093632958801,2.5316455696202533,18.0,False
+1,"A/C feed ratio, B comp. const. (step)",DPCA,SPE,99.37578027465668,1.89873417721519,15.0,False
+1,"A/C feed ratio, B comp. const. (step)",DPCA,Combined,99.37578027465668,1.89873417721519,15.0,False
+2,"B composition, A/C ratio const. (step)",PCA,T2,98.50187265917603,0.625,36.0,False
+2,"B composition, A/C ratio const. (step)",PCA,SPE,98.62671660424469,0.625,36.0,False
+2,"B composition, A/C ratio const. (step)",PCA,Combined,98.62671660424469,1.25,36.0,False
+2,"B composition, A/C ratio const. (step)",DPCA,T2,98.62671660424469,1.89873417721519,33.0,False
+2,"B composition, A/C ratio const. (step)",DPCA,SPE,97.62796504369538,3.1645569620253164,69.0,False
+2,"B composition, A/C ratio const. (step)",DPCA,Combined,98.62671660424469,3.1645569620253164,33.0,False
+3,D feed temperature (step),PCA,T2,1.1235955056179776,6.875000000000001,,False
+3,D feed temperature (step),PCA,SPE,3.245942571785269,0.625,,False
+3,D feed temperature (step),PCA,Combined,2.4968789013732833,3.75,,False
+3,D feed temperature (step),DPCA,T2,1.8726591760299627,2.5316455696202533,,False
+3,D feed temperature (step),DPCA,SPE,1.2484394506866416,1.89873417721519,,False
+3,D feed temperature (step),DPCA,Combined,1.6229712858926344,3.1645569620253164,,False
+4,Reactor CW inlet temp. (step),PCA,T2,53.807740324594256,1.875,66.0,False
+4,Reactor CW inlet temp. (step),PCA,SPE,99.87515605493134,3.125,3.0,False
+4,Reactor CW inlet temp. (step),PCA,Combined,99.87515605493134,1.25,3.0,False
+4,Reactor CW inlet temp. (step),DPCA,T2,47.565543071161045,3.79746835443038,3.0,False
+4,Reactor CW inlet temp. (step),DPCA,SPE,99.87515605493134,2.5316455696202533,3.0,False
+4,Reactor CW inlet temp. (step),DPCA,Combined,99.87515605493134,5.063291139240507,3.0,False
+5,Condenser CW inlet temp. (step),PCA,T2,24.968789013732835,0.0,3.0,False
+5,Condenser CW inlet temp. (step),PCA,SPE,23.470661672908864,0.625,6.0,False
+5,Condenser CW inlet temp. (step),PCA,Combined,26.217228464419474,0.0,3.0,False
+5,Condenser CW inlet temp. (step),DPCA,T2,26.591760299625467,0.0,6.0,False
+5,Condenser CW inlet temp. (step),DPCA,SPE,19.975031210986266,1.89873417721519,3.0,False
+5,Condenser CW inlet temp. (step),DPCA,Combined,27.340823970037455,1.89873417721519,3.0,False
+6,A feed loss (step),PCA,T2,93.22033898305084,0.0,24.0,True
+6,A feed loss (step),PCA,SPE,99.15254237288136,1.875,3.0,True
+6,A feed loss (step),PCA,Combined,99.15254237288136,1.25,3.0,True
+6,A feed loss (step),DPCA,T2,96.61016949152543,3.1645569620253164,21.0,True
+6,A feed loss (step),DPCA,SPE,99.15254237288136,0.0,3.0,True
+6,A feed loss (step),DPCA,Combined,99.15254237288136,1.2658227848101267,3.0,True
+7,C header pressure loss (step),PCA,T2,99.87515605493134,0.625,3.0,False
+7,C header pressure loss (step),PCA,SPE,99.87515605493134,4.375,3.0,False
+7,C header pressure loss (step),PCA,Combined,99.87515605493134,3.125,3.0,False
+7,C header pressure loss (step),DPCA,T2,99.75031210986268,1.89873417721519,6.0,False
+7,C header pressure loss (step),DPCA,SPE,99.87515605493134,3.1645569620253164,3.0,False
+7,C header pressure loss (step),DPCA,Combined,99.87515605493134,3.79746835443038,3.0,False
+8,"A, B, C feed composition (random)",PCA,T2,97.12858926342072,3.75,75.0,False
+8,"A, B, C feed composition (random)",PCA,SPE,95.63046192259675,3.75,69.0,False
+8,"A, B, C feed composition (random)",PCA,Combined,97.37827715355806,5.0,63.0,False
+8,"A, B, C feed composition (random)",DPCA,T2,97.00374531835206,0.6329113924050633,78.0,False
+8,"A, B, C feed composition (random)",DPCA,SPE,95.63046192259675,2.5316455696202533,72.0,False
+8,"A, B, C feed composition (random)",DPCA,Combined,97.2534332084894,0.6329113924050633,66.0,False
+9,D feed temperature (random),PCA,T2,1.4981273408239701,1.25,,False
+9,D feed temperature (random),PCA,SPE,2.6217228464419478,3.125,,False
+9,D feed temperature (random),PCA,Combined,2.9962546816479403,2.5,,False
+9,D feed temperature (random),DPCA,T2,1.7478152309612984,1.2658227848101267,,False
+9,D feed temperature (random),DPCA,SPE,2.3720349563046192,1.2658227848101267,,False
+9,D feed temperature (random),DPCA,Combined,2.1223470661672907,1.2658227848101267,,False
+10,C feed temperature (random),PCA,T2,16.229712858926344,1.25,1545.0,False
+10,C feed temperature (random),PCA,SPE,49.68789013732834,1.875,99.0,False
+10,C feed temperature (random),PCA,Combined,48.56429463171036,1.875,99.0,False
+10,C feed temperature (random),DPCA,T2,32.33458177278402,0.6329113924050633,732.0,False
+10,C feed temperature (random),DPCA,SPE,42.57178526841448,0.6329113924050633,99.0,False
+10,C feed temperature (random),DPCA,Combined,50.43695380774032,0.0,99.0,False
+11,Reactor CW inlet temp. (random),PCA,T2,47.565543071161045,0.625,81.0,False
+11,Reactor CW inlet temp. (random),PCA,SPE,64.04494382022472,0.0,21.0,False
+11,Reactor CW inlet temp. (random),PCA,Combined,72.28464419475655,0.0,18.0,False
+11,Reactor CW inlet temp. (random),DPCA,T2,49.43820224719101,0.6329113924050633,24.0,False
+11,Reactor CW inlet temp. (random),DPCA,SPE,88.63920099875156,1.2658227848101267,18.0,False
+11,Reactor CW inlet temp. (random),DPCA,Combined,88.38951310861424,1.2658227848101267,18.0,False
+12,Condenser CW inlet temp. (random),PCA,T2,97.75280898876404,0.0,30.0,False
+12,Condenser CW inlet temp. (random),PCA,SPE,94.3820224719101,1.25,51.0,False
+12,Condenser CW inlet temp. (random),PCA,Combined,97.8776529338327,0.0,33.0,False
+12,Condenser CW inlet temp. (random),DPCA,T2,97.8776529338327,1.2658227848101267,33.0,False
+12,Condenser CW inlet temp. (random),DPCA,SPE,94.7565543071161,1.2658227848101267,33.0,False
+12,Condenser CW inlet temp. (random),DPCA,Combined,98.12734082397003,2.5316455696202533,33.0,False
+13,Reaction kinetics (slow drift),PCA,T2,89.63795255930087,0.0,261.0,False
+13,Reaction kinetics (slow drift),PCA,SPE,91.2609238451935,2.5,228.0,False
+13,Reaction kinetics (slow drift),PCA,Combined,91.2609238451935,2.5,228.0,False
+13,Reaction kinetics (slow drift),DPCA,T2,90.63670411985018,0.6329113924050633,222.0,False
+13,Reaction kinetics (slow drift),DPCA,SPE,89.63795255930087,0.0,228.0,False
+13,Reaction kinetics (slow drift),DPCA,Combined,90.88639200998752,0.0,222.0,False
+14,Reactor CW valve (sticking),PCA,T2,99.12609238451935,2.5,0.0,False
+14,Reactor CW valve (sticking),PCA,SPE,99.75031210986268,7.5,6.0,False
+14,Reactor CW valve (sticking),PCA,Combined,99.87515605493134,6.25,3.0,False
+14,Reactor CW valve (sticking),DPCA,T2,99.87515605493134,8.227848101265822,3.0,False
+14,Reactor CW valve (sticking),DPCA,SPE,99.75031210986268,3.1645569620253164,6.0,False
+14,Reactor CW valve (sticking),DPCA,Combined,99.87515605493134,6.962025316455696,3.0,False
+15,Condenser CW valve (sticking),PCA,T2,1.373283395755306,1.875,,False
+15,Condenser CW valve (sticking),PCA,SPE,1.9975031210986267,1.25,,False
+15,Condenser CW valve (sticking),PCA,Combined,2.247191011235955,3.125,,False
+15,Condenser CW valve (sticking),DPCA,T2,1.4981273408239701,3.79746835443038,,False
+15,Condenser CW valve (sticking),DPCA,SPE,2.746566791510612,0.0,,False
+15,Condenser CW valve (sticking),DPCA,Combined,2.247191011235955,1.89873417721519,,False
+16,Unknown,PCA,T2,8.3645443196005,1.25,1359.0,False
+16,Unknown,PCA,SPE,41.4481897627965,0.625,120.0,False
+16,Unknown,PCA,Combined,38.826466916354555,0.625,120.0,False
+16,Unknown,DPCA,T2,11.735330836454432,2.5316455696202533,534.0,False
+16,Unknown,DPCA,SPE,44.31960049937578,1.89873417721519,117.0,False
+16,Unknown,DPCA,Combined,44.694132334581774,2.5316455696202533,117.0,False
+17,Unknown,PCA,T2,76.02996254681648,2.5,21.0,False
+17,Unknown,PCA,SPE,96.25468164794007,5.625,15.0,False
+17,Unknown,PCA,Combined,96.00499375780275,3.125,15.0,False
+17,Unknown,DPCA,T2,82.02247191011236,1.2658227848101267,24.0,False
+17,Unknown,DPCA,SPE,97.8776529338327,1.89873417721519,15.0,False
+17,Unknown,DPCA,Combined,97.8776529338327,1.2658227848101267,15.0,False
+18,Unknown,PCA,T2,87.61904761904762,0.0,159.0,True
+18,Unknown,PCA,SPE,89.04761904761904,0.0,156.0,True
+18,Unknown,PCA,Combined,89.04761904761904,0.0,156.0,True
+18,Unknown,DPCA,T2,87.38095238095238,0.0,162.0,True
+18,Unknown,DPCA,SPE,89.28571428571429,0.6329113924050633,141.0,True
+18,Unknown,DPCA,Combined,89.28571428571429,0.0,141.0,True
+19,Unknown,PCA,T2,8.98876404494382,1.25,,False
+19,Unknown,PCA,SPE,8.489388264669163,0.0,,False
+19,Unknown,PCA,Combined,13.108614232209737,1.25,,False
+19,Unknown,DPCA,T2,16.729088639201,0.0,180.0,False
+19,Unknown,DPCA,SPE,22.47191011235955,0.6329113924050633,,False
+19,Unknown,DPCA,Combined,25.842696629213485,0.6329113924050633,78.0,False
+20,Unknown,PCA,T2,24.719101123595504,1.25,207.0,False
+20,Unknown,PCA,SPE,49.313358302122346,1.25,177.0,False
+20,Unknown,PCA,Combined,48.064918851435706,1.25,177.0,False
+20,Unknown,DPCA,T2,35.830212234706615,0.0,201.0,False
+20,Unknown,DPCA,SPE,55.181023720349565,1.89873417721519,177.0,False
+20,Unknown,DPCA,Combined,55.0561797752809,1.2658227848101267,177.0,False

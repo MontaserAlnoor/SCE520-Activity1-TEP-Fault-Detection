@@ -1,0 +1,192 @@
+{
+  "_info": {
+    "columns": "XMEAS(1-41), XMV(1-11)",
+    "sampling_s": 180,
+    "fault_onset_h": 8.0,
+    "fault_onset_sample": 160
+  },
+  "fault_01_test": {
+    "seed": 1001,
+    "hours": 48.0,
+    "fault": 1,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 124.0
+  },
+  "fault_02_test": {
+    "seed": 1002,
+    "hours": 48.0,
+    "fault": 2,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 128.1
+  },
+  "fault_03_test": {
+    "seed": 1003,
+    "hours": 48.0,
+    "fault": 3,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 112.4
+  },
+  "fault_04_test": {
+    "seed": 1004,
+    "hours": 48.0,
+    "fault": 4,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 112.4
+  },
+  "fault_05_test": {
+    "seed": 1005,
+    "hours": 48.0,
+    "fault": 5,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 125.6
+  },
+  "fault_06_test": {
+    "seed": 1006,
+    "hours": 48.0,
+    "fault": 6,
+    "samples": 278,
+    "shutdown": true,
+    "runtime_s": 34.3
+  },
+  "fault_07_test": {
+    "seed": 1007,
+    "hours": 48.0,
+    "fault": 7,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 134.2
+  },
+  "fault_08_test": {
+    "seed": 1008,
+    "hours": 48.0,
+    "fault": 8,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 115.9
+  },
+  "fault_09_test": {
+    "seed": 1009,
+    "hours": 48.0,
+    "fault": 9,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 112.9
+  },
+  "fault_10_test": {
+    "seed": 1010,
+    "hours": 48.0,
+    "fault": 10,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 122.5
+  },
+  "fault_11_test": {
+    "seed": 1011,
+    "hours": 48.0,
+    "fault": 11,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 122.7
+  },
+  "fault_12_test": {
+    "seed": 1012,
+    "hours": 48.0,
+    "fault": 12,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 107.6
+  },
+  "fault_13_test": {
+    "seed": 1013,
+    "hours": 48.0,
+    "fault": 13,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 103.8
+  },
+  "fault_14_test": {
+    "seed": 1014,
+    "hours": 48.0,
+    "fault": 14,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 105.9
+  },
+  "fault_15_test": {
+    "seed": 1015,
+    "hours": 48.0,
+    "fault": 15,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 107.7
+  },
+  "fault_16_test": {
+    "seed": 1016,
+    "hours": 48.0,
+    "fault": 16,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 110.5
+  },
+  "fault_17_test": {
+    "seed": 1017,
+    "hours": 48.0,
+    "fault": 17,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 111.2
+  },
+  "fault_18_test": {
+    "seed": 1018,
+    "hours": 48.0,
+    "fault": 18,
+    "samples": 580,
+    "shutdown": true,
+    "runtime_s": 66.0
+  },
+  "fault_19_test": {
+    "seed": 1019,
+    "hours": 48.0,
+    "fault": 19,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 112.7
+  },
+  "fault_20_test": {
+    "seed": 1020,
+    "hours": 48.0,
+    "fault": 20,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 115.2
+  },
+  "normal_test": {
+    "seed": 303,
+    "hours": 48.0,
+    "fault": 0,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 119.3
+  },
+  "normal_train": {
+    "seed": 101,
+    "hours": 25.0,
+    "fault": 0,
+    "samples": 501,
+    "shutdown": false,
+    "runtime_s": 58.9
+  },
+  "normal_val": {
+    "seed": 202,
+    "hours": 48.0,
+    "fault": 0,
+    "samples": 961,
+    "shutdown": false,
+    "runtime_s": 120.1
+  }
+}

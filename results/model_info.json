@@ -1,0 +1,20 @@
+{
+  "PCA": {
+    "lags": 0,
+    "components": 30,
+    "variables": 52,
+    "T2_limit": 53.59464916535652,
+    "SPE_limit": 15.492172389480716,
+    "T2_limit_theory": 55.45216290725092,
+    "SPE_limit_theory": 10.603262171097473
+  },
+  "DPCA": {
+    "lags": 2,
+    "components": 64,
+    "variables": 156,
+    "T2_limit": 101.17673866624703,
+    "SPE_limit": 41.081820448743485,
+    "T2_limit_theory": 110.73330374045051,
+    "SPE_limit_theory": 23.837573753159763
+  }
+}
